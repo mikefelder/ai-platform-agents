@@ -7,7 +7,7 @@
     "cypress:open": "cypress open"
   },
   "devDependencies": {
-    "cypress": "^16.4.0",
+    "cypress": "^16.5.0",
     "typescript": "^7.0.2"
   }
 }
